@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tron Theme Colors -->
+    <color name="tron_black">#FF0A0A0A</color>
+    <color name="tron_surface">#FF1A1A1A</color>
+    <color name="tron_pink">#FFF400A1</color>
+    <color name="tron_light_gray">#FFCCCCCC</color>
+    <color name="tron_white">#FFFFFFFF</color>
+</resources>
